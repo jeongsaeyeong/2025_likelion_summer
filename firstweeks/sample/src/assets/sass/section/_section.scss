@@ -1,0 +1,32 @@
+.Nav_wrap {
+    position: fixed;
+    bottom: 0;
+    height: 75px;
+    width: 414px;
+    background-color: var(--background);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+
+    a {
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        align-items: center;
+
+        img {
+            width: 24px;
+            margin-bottom: 2px;
+        }
+
+        p {
+            font-family: var(--cata);
+            font-size: 12px;
+        }
+
+        .click {
+            color: var(--main);
+        }
+    }
+}

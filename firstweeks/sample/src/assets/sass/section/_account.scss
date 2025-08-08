@@ -1,0 +1,86 @@
+.Profile_wrap {
+    background-color: var(--background);
+    padding: 68px 30px 0;
+
+    .header {
+        button {
+            width: 100%;
+            justify-content: left;
+
+            img {
+                width: 6px;
+                margin-bottom: 23px;
+            }
+        }
+    }
+
+    .main {
+        .top {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 29px;
+
+            h1 {
+                width: 100%;
+                text-align: left;
+                font-size: 34px;
+                font-weight: 700;
+                margin-bottom: 26px;
+            }
+
+            >div {
+                width: 150px;
+                height: 150px;
+                border-radius: 500px;
+                object-fit: cover;
+                margin-bottom: 21px;
+            }
+
+            h2 {
+                font-size: 22px;
+                margin-bottom: 7px;
+            }
+
+            p {
+                font-size: 17px;
+                font-family: var(--nanum);
+            }
+        }
+
+        .bottom {
+            >div {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                background-color: var(--white);
+                border-radius: 4px;
+                height: 60px;
+                box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.04);
+                margin-bottom: 20px;
+                padding: 18px 23px 18px 15px;
+
+                div {
+                    display: flex;
+                    align-items: center;
+
+                    >img {
+                        width: 24px;
+                        margin-right: 36px;
+                    }
+
+                    p {
+                        font-weight: 500;
+                        font-size: 17px;
+                        font-family: var(--nanum);
+                    }
+                }
+
+                button {
+                    width: 8px;
+                    object-fit: cover;
+                }
+            }
+        }
+    }
+}
